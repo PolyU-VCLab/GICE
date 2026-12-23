@@ -7,7 +7,7 @@ Ruodai Cui<sup>1</sup> · Shuaizheng Liu<sup>1,2</sup> · Rongyuan Wu<sup>1,2</s
 <sup>1</sup> The Hong Kong Polytechnic University &nbsp; <sup>2</sup> OPPO Research Institute  
 <sup>✉</sup> Corresponding author
 
-[**Model Weights**](https://huggingface.co/lahaina/GICE) · [**PyTorch Code**](src/) · [**MIT License**](LICENSE)
+[**arXiv**](https://arxiv.org/abs/2612.37444) · [**Model Weights**](https://huggingface.co/lahaina/GICE) · [**PyTorch Code**](src/) · [**MIT License**](LICENSE)
 
 [Results](#results) · [Method](#method) · [Installation](#installation) · [Models](#models) · [Quick Start](#quick-start) · [Training](#training)
 
